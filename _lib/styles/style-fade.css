@@ -1,0 +1,156 @@
+/*******************************************************************************
+
+FILE: style.css
+AUTHOR: Takashi Okamoto mud(tm) - http://www.mudcorp.com/
+VERSION: 1.0 - initial public release
+DATE: 07/22/2005
+
+--------------------------------------------------------------------------------
+
+This file is part of MudFadeGallery.
+
+	MudFadeGallery is free software; you can redistribute it and/or modify
+	it under the terms of the GNU General Public License as published by
+	the Free Software Foundation; either version 2 of the License, or
+	(at your option) any later version.
+	
+	MudFadeGallery is distributed in the hope that it will be useful,
+	but WITHOUT ANY WARRANTY; without even the implied warranty of
+	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+	GNU General Public License for more details.
+	
+	You should have received a copy of the GNU General Public License
+	along with Foobar; if not, write to the Free Software
+	Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+
+*******************************************************************************/
+
+body, a {
+	background-color: white;
+	color: black;
+	font-family: Arial, Helvetica, Geneva, Sans-serif;
+	font-size: 11px;
+	line-height: 15px;
+}
+
+a:link {color:#0099CC; text-decoration: none;}      
+a:visited {color:#0099CC;}  
+a:hover {background-color:#0099CC; color: #fff;}  
+a:active {color:#0099CC;}
+
+
+
+ul, li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+ul {
+	padding: 0px;
+}
+
+li {
+	padding: 0px;
+}
+
+#imgs-frame {
+	float: left;
+	width: 896px;
+	height: 420px;
+	display: block;
+	position: fixed;
+	left: 0px;
+	top: 0px;
+	background-color: white;
+}
+
+#controller {
+	width: 886px;
+	text-align: right;
+	padding-left: 0px;
+	z-index: 10;
+	position: fixed;
+	top: 424px;
+}
+
+#text-feature {
+	float: left;
+	padding-left: 0px;
+	z-index: 10;
+	position: fixed;
+	top: 424px;
+	left: 0px;
+}
+
+#caption-people {
+	position:fixed;
+	padding-left: 8px;
+	float:left;
+}
+
+#imgs-frame-people {
+	float: left;
+	width: 288px;
+	height: 321px;
+	position: fixed;
+	left: 0px;
+	top: 38px;
+	background-color: white;
+}
+
+#controller-people {
+	width: 266px;
+	text-align: right;
+	position: fixed;
+	top: 364px;
+}
+
+#text-people {
+	float: left;
+	padding-left: 8px;
+	position: fixed;
+	top: 364px;
+}
+
+
+
+
+#caption-research {
+	position: fixed;
+	width: 560px;
+	height: 375px;
+	left: 16px;
+	top: 38px;
+}
+
+#imgs-frame-research {
+	float: left;
+	width: 592px;
+	height: 375px;
+	position: fixed;
+	left: 0px;
+	top: 38px;
+	background-color: white;
+}
+
+
+#controller-research {
+	width: 560px;
+	text-align: right;
+	position: fixed;
+}
+
+
+
+#text-research {
+	float: left;
+	padding-left: 8px;
+	position: fixed;
+}
+
+#more {
+	left:240px;
+	position:fixed;
+	float:right;
+}
