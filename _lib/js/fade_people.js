@@ -57,44 +57,44 @@ function init() {
 	imgsGallery[0].caption = "Ahmad (Mo) Khalil<br>Principal Investigator, <a href=_docs/CV-mokhalil.pdf target=_blank>CV</a>";
 	
 	imgsGallery[1] = new Object();
-	imgsGallery[1].image = "_images/altangerel.jpg";
-	imgsGallery[1].title = "otga@seas.harvard.edu";
-	imgsGallery[1].caption = "Otgo Altangerel<br>Lab Manager";
+	imgsGallery[1].image = "_images/patel.jpg";
+	imgsGallery[1].title = "nikit_patel@seas.harvard.edu";
+	imgsGallery[1].caption = "Nikit Patel<br>Research Scientist";
 	
 	imgsGallery[2] = new Object();
-	imgsGallery[2].image = "_images/angstman.jpg";
-	imgsGallery[2].title = "jamesangstman@fas.harvard.edu";
-	imgsGallery[2].caption = "James Angstman<br>Postdoctoral Fellow";
-		
-	imgsGallery[3] = new Object();
-	imgsGallery[3].image = "_images/moussa.jpg";
-	imgsGallery[3].title = "hagar.moussa@gmail.com";
-	imgsGallery[3].caption = "Hagar Moussa<br>Postdoctoral Fellow";
+	imgsGallery[2].image = "_images/ravikumar.jpg";
+	imgsGallery[2].title = "arjun_ravikumar@seas.harvard.edu";
+	imgsGallery[2].caption = "Arjun Ravikumar<br>Research Scientist";
 	
+	imgsGallery[3] = new Object();
+	imgsGallery[3].image = "_images/raymond.jpg";
+	imgsGallery[3].title = "mraymond@broadinstitute.org";
+	imgsGallery[3].caption = "Mike Raymond<br>Research Scientist";
+
 	imgsGallery[4] = new Object();
-	imgsGallery[4].image = "_images/patel.jpg";
-	imgsGallery[4].title = "nikit_patel@seas.harvard.edu";
-	imgsGallery[4].caption = "Nikit Patel<br>Research Scientist";
+	imgsGallery[4].image = "_images/wong.jpg";
+	imgsGallery[4].title = "brandon_wong@seas.harvard.edu";
+	imgsGallery[4].caption = "Brandon Wong<br>Research Scientist";
 	
 	imgsGallery[5] = new Object();
-	imgsGallery[5].image = "_images/ravikumar.jpg";
-	imgsGallery[5].title = "arjun_ravikumar@seas.harvard.edu";
-	imgsGallery[5].caption = "Arjun Ravikumar<br>Research Scientist";
+	imgsGallery[5].image = "_images/altangerel.jpg";
+	imgsGallery[5].title = "otga@seas.harvard.edu";
+	imgsGallery[5].caption = "Otgo Altangerel<br>Lab Manager";
 	
 	imgsGallery[6] = new Object();
-	imgsGallery[6].image = "_images/raymond.jpg";
-	imgsGallery[6].title = "mraymond@broadinstitute.org";
-	imgsGallery[6].caption = "Mike Raymond<br>Research Scientist";
-	
+	imgsGallery[6].image = "_images/angstman.jpg";
+	imgsGallery[6].title = "jamesangstman@fas.harvard.edu";
+	imgsGallery[6].caption = "James Angstman<br>Postdoctoral Fellow";
+		
 	imgsGallery[7] = new Object();
-	imgsGallery[7].image = "_images/tong.jpg";
-	imgsGallery[7].title = "kai_tong@seas.harvard.edu";
-	imgsGallery[7].caption = "Kai Tong<br>Postdoctoral Fellow";
+	imgsGallery[7].image = "_images/moussa.jpg";
+	imgsGallery[7].title = "hagar.moussa@gmail.com";
+	imgsGallery[7].caption = "Hagar Moussa<br>Postdoctoral Fellow";
 	
 	imgsGallery[8] = new Object();
-	imgsGallery[8].image = "_images/wong.jpg";
-	imgsGallery[8].title = "brandon_wong@seas.harvard.edu";
-	imgsGallery[8].caption = "Brandon Wong<br>Research Scientist";
+	imgsGallery[8].image = "_images/tong.jpg";
+	imgsGallery[8].title = "kai_tong@seas.harvard.edu";
+	imgsGallery[8].caption = "Kai Tong<br>Postdoctoral Fellow";
 	
 	imgsGallery[9] = new Object();
 	imgsGallery[9].image = "_images/borders.jpg";
